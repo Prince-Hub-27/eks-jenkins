@@ -20,3 +20,4 @@ secrets.json
 
 # Logs
 *.log
+.kube/

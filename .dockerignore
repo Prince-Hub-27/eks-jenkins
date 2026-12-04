@@ -9,3 +9,5 @@ build-check/
 *.pem
 *.key
 secrets/
+.kube/
+.trivy-cache/
