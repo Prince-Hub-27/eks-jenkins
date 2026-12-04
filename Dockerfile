@@ -18,4 +18,7 @@ COPY --from=build /app/publish .
 ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 
+# Run the application as a non-root user
+USER 1654
+
 ENTRYPOINT ["dotnet", "dotnet.dll"]
